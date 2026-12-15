@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&reversal=false&text=RennZSync&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&stroke=-&desc=WhatsApp%20Bot%20%26%20Library%20Developer&descSize=20&descAlign=50&descAlignY=60&theme=cobalt" width="100%" />
+<img src="banner.png" width="100%" alt="RennZSync" />
 
 <a href="https://github.com/RennZSync">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=24C6DC&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Renz+%F0%9F%91%8B;WhatsApp+Bot+%26+Library+Developer;Maintainer+of+%40rennzsync%2Fbaileys;JavaScript+%7C+TypeScript+%7C+Python;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
