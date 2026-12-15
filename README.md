@@ -51,7 +51,7 @@ const renz = {
 | 🤖 **Base-baileys** | Ready-to-use WhatsApp bot base | [Repo](https://github.com/RennZSync/Base-baileys) |
 | 🧩 **plugins** | Plugin collection for bots | [Repo](https://github.com/RennZSync/plugins) |
 | 🎵 **jeketi-rhythm-tools** | Userscript auto-play for jeketi-rhythm.web.id | [Repo](https://github.com/RennZSync/jeketi-rhythm-tools) |
-| 🌐 **Portfolio** | Personal website | [aboutt-rennz.vercel.app](https://aboutt-rennz.vercel.app) |
+| 🌐 **Portfolio** | Personal website | [renzsync.my.id](https://www.renzsync.my.id) |
 
 </div>
 
@@ -97,7 +97,7 @@ const renz = {
 <a href="https://t.me/RennZSync"><img src="https://img.shields.io/badge/Telegram-RennZSync-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 <a href="https://pastebin.com/u/RennZzx"><img src="https://img.shields.io/badge/Pastebin-RennZzx-02456C?style=for-the-badge&logo=pastebin&logoColor=white" /></a>
 <br/>
-<a href="https://aboutt-rennz.vercel.app"><img src="https://img.shields.io/badge/Website-aboutt--rennz.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.renzsync.my.id"><img src="https://img.shields.io/badge/Website-renzsync.my.id-000000?style=for-the-badge&logo=globe&logoColor=white" /></a>
 <a href="https://www.npmjs.com/package/@rennzsync/baileys"><img src="https://img.shields.io/badge/npm-@rennzsync/baileys-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>
 
 </div>
