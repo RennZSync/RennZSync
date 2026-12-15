@@ -1,7 +1,6 @@
-<!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&reversal=false&text=RennZSync&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&stroke=-&desc=WhatsApp%20Bot%20and%20Library%20Developer&descSize=20&descAlign=50&descAlignY=62&theme=cobalt" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&reversal=false&text=RennZSync&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&stroke=-&desc=WhatsApp%20Bot%20%26%20Library%20Developer&descSize=20&descAlign=50&descAlignY=60&theme=cobalt" width="100%" />
 
 <a href="https://github.com/RennZSync">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=24C6DC&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Renz+%F0%9F%91%8B;WhatsApp+Bot+%26+Library+Developer;Maintainer+of+%40rennzsync%2Fbaileys;JavaScript+%7C+TypeScript+%7C+Python;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
@@ -13,10 +12,6 @@
 <img src="https://img.shields.io/github/followers/RennZSync?style=for-the-badge&logo=github&color=302b63" alt="followers" />
 <img src="https://img.shields.io/npm/v/@rennzsync/baileys?style=for-the-badge&logo=npm&color=cb3837&label=baileys" alt="npm" />
 
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt" />
 </div>
 
 ## 👤 About Me
@@ -38,28 +33,12 @@ const renz = {
 - 💬 Ask me about **WhatsApp, bots, and coding**
 - 🌐 Portfolio: **[ABOUT RENNZSYNC](https://www.renzsync.my.id)**
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt" />
-</div>
-
 ## 🛠️ Tech Stack
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=js,ts,python,sqlite,nodejs,git,github,vercel,linux,html,css&perline=11" alt="stack" />
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt" />
 </div>
 
 ## 📦 Featured Projects
@@ -71,12 +50,9 @@ const renz = {
 | 🔌 **baileys** | WhatsApp library (`@rennzsync/baileys`, ESM only) | [Repo](https://github.com/RennZSync/baileys) · [npm](https://www.npmjs.com/package/@rennzsync/baileys) |
 | 🤖 **Base-baileys** | Ready-to-use WhatsApp bot base | [Repo](https://github.com/RennZSync/Base-baileys) |
 | 🧩 **plugins** | Plugin collection for bots | [Repo](https://github.com/RennZSync/plugins) |
+| 🎵 **jeketi-rhythm-tools** | Userscript auto-play for jeketi-rhythm.web.id | [Repo](https://github.com/RennZSync/jeketi-rhythm-tools) |
 | 🌐 **Portfolio** | Personal website | [aboutt-rennz.vercel.app](https://aboutt-rennz.vercel.app) |
 
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt" />
 </div>
 
 ## 📊 GitHub Stats
@@ -91,10 +67,6 @@ const renz = {
 
 <img src="https://streak-stats.demolab.com/?user=RennZSync&background=0D1117&hide_border=true&border_radius=12&ring=FF1E1E&fire=FF4500&currStreakNum=FF3B3B&currStreakLabel=FF1E1E&sideNums=FF5C5C&sideLabels=FF1E1E&dates=FFB3B3" />
 
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt" />
 </div>
 
 ## 🎮 Arcade
@@ -113,10 +85,6 @@ const renz = {
 
 </div>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt" />
-</div>
-
 ## 🌐 Connect With Me
 
 <div align="center">
@@ -132,10 +100,6 @@ const renz = {
 <a href="https://aboutt-rennz.vercel.app"><img src="https://img.shields.io/badge/Website-aboutt--rennz.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://www.npmjs.com/package/@rennzsync/baileys"><img src="https://img.shields.io/badge/npm-@rennzsync/baileys-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>
 
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt" />
 </div>
 
 ## ☕ Support Me
